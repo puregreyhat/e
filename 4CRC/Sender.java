@@ -19,10 +19,10 @@ class Sender {
 
     public static void main(String[] args) throws Exception {
         Scanner sc = new Scanner(System.in);
-        Socket s = new Socket("localhost", 5000);
+        Socket s = new Socket("localhost", 5001);
         DataOutputStream out = new DataOutputStream(s.getOutputStream());
 
-        String div = "101";
+        String div = "111";
 
         System.out.print("Enter binary data: ");
         String data = sc.next();

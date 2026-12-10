@@ -15,7 +15,7 @@ class Receiver {
     }
 
     public static void main(String[] args) throws Exception {
-        ServerSocket ss = new ServerSocket(5000);
+        ServerSocket ss = new ServerSocket(5001);
         System.out.println("Waiting for sender...");
 
         Socket s = ss.accept();

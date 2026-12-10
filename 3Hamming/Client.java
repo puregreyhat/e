@@ -6,7 +6,7 @@ import java.util.*;
 class Client {
     public static void main(String[] args) throws Exception {
         Scanner sc = new Scanner(System.in);
-        Socket s = new Socket("localhost", 5000);
+        Socket s = new Socket("localhost", 5001);
         DataOutputStream out = new DataOutputStream(s.getOutputStream());
 
         System.out.print("Enter character: ");
